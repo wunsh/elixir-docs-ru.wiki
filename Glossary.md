@@ -1,3 +1,4 @@
+List of terms:
 1. arity	 – арность
 1. backend	back-end – бэкенд
 1. benchmark	 – бенчмарк
